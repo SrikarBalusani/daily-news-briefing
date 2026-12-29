@@ -21,15 +21,15 @@ President Donald Trump says he won't sign an export control bill limiting China'
 Sources: The Verge, BBC, Sky News, CNBC
 https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act
 
-5. Axis Bank detects cyber attack, 11th financial institution to be impacted
-Private sector lender Axis Bank said it has detected a cyber attack and promptly initiated necessary precautionary and remedial measures. With this, Axis Bank has become the 11th financial firm to be affected by a cyber attack in recent days. In a late filing on Sunday, Axis Bank said it promptly initiated necessary precautionary and remedial measures upon detecting the incident.
-Sources: YourStory, Hindustan Times, Inc42, The Hindu
-https://yourstory.com/2026/12/axis-bank-detects-cyber-attack-11th-financial-institution-to-be-impacted
-
-6. Large Bakery Excavated in Armenia
+5. Large Bakery Excavated in Armenia
 YEREVAN, ARMENIA—Bread ovens, charred grains of wheat and barley, grinding stones, and large storage vessels have been unearthed at the site of the ancient Urartian city of Argishtikhinili, according to a Türkiye Today report. The city was founded in Armenia’s Ararat Valley in the eighth century B.C. by King Argishti I.
 Source: Archaeology Magazine (one outlet)
 https://archaeology.org/news/2026/12/28/large-bakery-excavated-in-armenia/
+
+6. Axis Bank detects cyber attack, 11th financial institution to be impacted
+Private sector lender Axis Bank said it has detected a cyber attack and promptly initiated necessary precautionary and remedial measures. With this, Axis Bank has become the 11th financial firm to be affected by a cyber attack in recent days. In a late filing on Sunday, Axis Bank said it promptly initiated necessary precautionary and remedial measures upon detecting the incident.
+Sources: YourStory, Hindustan Times, The Hindu, Inc42
+https://yourstory.com/2026/12/axis-bank-detects-cyber-attack-11th-financial-institution-to-be-impacted
 
 7. A Historian Unearthed a 1593 Lawsuit Against William Shakespeare, Who Had Been in Debt During a Bubonic Plague Outbreak
 The court record sheds new light on the Bard’s early career in London. Found in the archives with the help of A.I. tools, it had been hiding in plain sight for years
