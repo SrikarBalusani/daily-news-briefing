@@ -1,0 +1,60 @@
+name: Prepare briefing
+
+# Every run refreshes the story pool. The first run after 4:30 AM India time also writes the day's briefing,
+# so a late or skipped run is picked up by the next one.
+on:
+  schedule:
+    - cron: "43 4 * * *"          # main run
+      timezone: "Asia/Kolkata"
+    - cron: "23 5 * * *"          # backup
+      timezone: "Asia/Kolkata"
+    - cron: "13 6 * * *"          # backup
+      timezone: "Asia/Kolkata"
+    - cron: "37 8-23/3 * * *"     # refresh the pool
+      timezone: "Asia/Kolkata"
+    - cron: "37 2 * * *"
+      timezone: "Asia/Kolkata"
+  workflow_dispatch:
+    inputs:
+      force:
+        description: Rewrite today's briefing (uses AI quota)
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: briefing
+  cancel-in-progress: false
+
+jobs:
+  prepare:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+      - name: Restore the story pool
+        run: |
+          mkdir -p state
+          if git fetch --depth=1 origin state; then git show FETCH_HEAD:pool.json > state/pool.json; fi
+      - name: Collect news and write the briefing if due
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          FORCE: ${{ inputs.force && '--force' || '' }}
+        run: python3 -m briefing.run $FORCE
+      - name: Save
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if [ -d briefings ] && [ -n "$(git status --porcelain briefings)" ]; then
+            git add briefings
+            git commit -m "Briefing for $(TZ=Asia/Kolkata date +%F)"
+            git pull --rebase origin main
+            git push origin HEAD:main
+          fi
+          # The pool lives in a single, constantly replaced commit so the repository never grows.
+          blob=$(git hash-object -w state/pool.json)
+          tree=$(printf '100644 blob %s\tpool.json\n' "$blob" | git mktree)
+          git push --force origin "$(git commit-tree "$tree" -m 'Story pool')":refs/heads/state
