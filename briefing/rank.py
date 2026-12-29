@@ -18,14 +18,15 @@ DROP = re.compile(r"""(?ix)
  deals?\sof|discount|coupon|promo\scode|%\soff|sponsored|partner\scontent|hands-on|buying\sguide|review:|reviewed|
  top\s\d+|\d+\s(best|things|ways|tips|books|films|movies|shows|photos|songs)|year\sin\s(review|pictures|photos)|
  (best|worst|biggest|top)\s.{0,40}\sof\s20\d\d|in\spictures|photos?\sof\sthe|pictures?\sof\sthe|word\sof\sthe\sday|
- morning\sbriefing|evening\sbriefing|apod|counting\sdown|here.s\severything|cartoon|podcasts|news\s(wrap|roundup)|roundup|weekly|highlights|key\stakeaways|top\sheadlines|
+ morning\sbriefing|evening\sbriefing|apod|starwatch|(as\s)?picked\sby\sour|best\s(wildlife\s)?photos|stories\sof\s.{0,30}20\d\d|counting\sdown|here.s\severything|cartoon|podcasts|news\s(wrap|roundup)|roundup|weekly|highlights|key\stakeaways|top\sheadlines|
  answer\skey|admit\scard|exam\sdate|recruitment|vacanc(y|ies)|board\sexams?|syllabus|result\sdeclared|
  share\sprice|stocks?\sto\s(buy|watch)|sensex|nifty|gold\s(rate|price)s?|petrol|ipo\s(gmp|allotment)|q[1-4]\sresults|
  weather\s(today|forecast)|imd\s(issues|predicts)|lottery\sresult|
  predict(ed|ion)\s(xi|lineup)|playing\sxi|fantasy|odds|transfer\s(news|rumou?rs?)|gossip|
  dating|breakup|broke\sup|divorce|relationship\swith|wedding|baby\sbump|bikini|flaunts|trolled|netizens|
  fans\s(react|go)|red\scarpet|birthday|net\sworth|spotted|you\swon.t\sbelieve|shocking|here.s\s(why|what|how)\syou\sshould)\b
- |^(watch|video|photos?|opinion|analysis|comment|letters?|obituary|review|in\sfocus|correction)\s?[:|]""")
+ |^(watch|video|photos?|opinion|analysis|comment|letters?|obituary|review|in\sfocus|correction)\s?[:|]
+ |\|\s?(letters?|opinion|editorial|podcast|video)\s*$""")
 
 ROUTINE = re.compile(r"""(?ix)\b(bjp|congress|aap|tmc|dmk|aiadmk|mla|mlas|mp|mps|minister|cm|chief\sminister|rahul|gandhi|modi|
  trump|biden|republicans?|democrats?|senat(e|or)|labour|tories|starmer|election|polls?|campaign|slams?|hits\sout|
@@ -128,7 +129,7 @@ def score(cluster):
     return value
 
 
-def candidates(items, is_target, recent_titles=(), limit=30, per_category=6, per_owner=4):
+def candidates(items, is_target, recent_titles=(), limit=50, per_owner=8):
     """Best trustworthy stories. `items` spans a few days so late or early coverage can corroborate a
     story, but every story must be led by an item for which is_target(item) is true."""
     seen, unique = set(), []
@@ -161,20 +162,14 @@ def candidates(items, is_target, recent_titles=(), limit=30, per_category=6, per
                           if len(i["text"]) > 60 and i["time"] <= latest), ""),
             "evidence": " ".join(i["title"] + " " + i["text"] for i in cluster)})
     stories.sort(key=lambda s: (-s["score"], s["link"]))
-    # Every subject's best story goes first, so quieter subjects always get a chance.
-    tops = {}
+    # Purely by score, with no subject quotas. The only cap stops one prolific outlet filling the list.
+    chosen, by_owner = [], Counter()
     for s in stories:
-        tops.setdefault(s["cat"], s)
-    first = [s for s in stories if tops[s["cat"]] is s]
-    chosen, by_cat, by_owner = [], Counter(), Counter()
-    for s in first + [s for s in stories if tops[s["cat"]] is not s]:
-        if by_cat[s["cat"]] < per_category and by_owner[s["owner"]] < per_owner:
-            by_cat[s["cat"]] += 1
+        if by_owner[s["owner"]] < per_owner:
             by_owner[s["owner"]] += 1
             chosen.append(s)
         if len(chosen) == limit:
             break
-    chosen.sort(key=lambda s: (-s["score"], s["link"]))
     for number, s in enumerate(chosen, 1):
         s["id"] = number
     return chosen

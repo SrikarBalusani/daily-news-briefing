@@ -1,6 +1,6 @@
 # Daily news briefing
 
-Emails 5–8 of yesterday's most interesting stories every morning at 7:30 AM India time, using only free services.
+Emails the 10–20 most interesting stories from yesterday every morning at 7:30 AM India time, using only free services.
 
 1. **GitHub Actions** (`.github/workflows/briefing.yml`) collects about 60 RSS feeds every few hours. The first run
    after 4:30 AM filters, groups and scores yesterday's stories, then makes one small AI call to pick and write them up.
@@ -15,7 +15,8 @@ Emails 5–8 of yesterday's most interesting stories every morning at 7:30 AM In
 ## Sourcing rules
 - Hard news needs two independent outlets.
 - Science, space, history, psychology and unusual stories may have one credible source, and are labelled "one outlet".
-- A story is rejected if the AI writes a number that isn't in the source text.
+- Stories are picked only on how interesting they are. There are no categories or per-subject limits.
+- If the AI writes a number that isn't in the source text, the publisher's own summary is used instead.
 
 ## Setup
 1. Add repository secrets `GEMINI_API_KEY` and `GROQ_API_KEY`. Without them you get the no-AI edition.

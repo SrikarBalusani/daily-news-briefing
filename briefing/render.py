@@ -25,8 +25,7 @@ def to_html(stories, covers, edition):
                f'{escape(s["why"])}</p>') if s["why"] else ""
         rows.append(
             f'<div style="padding:22px 0;border-top:1px solid #8884">'
-            f'<div style="font-size:13px;opacity:.7;margin-bottom:4px">{n}. {escape(s["cat"].capitalize())}</div>'
-            f'<h2 style="margin:0 0 8px;font-size:20px;line-height:1.3">{escape(s["headline"])}</h2>'
+            f'<h2 style="margin:0 0 8px;font-size:20px;line-height:1.3">{n}. {escape(s["headline"])}</h2>'
             f'<p style="margin:0;font-size:16px;line-height:1.55">{escape(s["what"])}</p>{why}'
             f'<p style="margin:10px 0 0;font-size:14px;opacity:.8">{escape(source_line(s))} &middot; '
             f'<a href="{escape(s["link"], quote=True)}">Read the full story</a></p></div>')

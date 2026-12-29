@@ -14,7 +14,11 @@ NOW = datetime(2026, 12, 28, 23, 15, tzinfo=timezone.utc)  # 4:45 AM IST on 29 D
 FEED = {"name": "BBC", "owner": "bbc", "cat": "world", "weight": 2}
 TOPICS = ["glacier lake drains overnight Iceland", "parrot learns chess openings Lisbon", "copper scroll decoded Jordan",
           "robot surgeon stitches grape Osaka", "medieval ship found beneath Oslo car park", "bees count to nine Zurich",
-          "volcano lightning recorded Guatemala", "violin made from spider silk Kyoto", "lost Mozart waltz played Vienna"]
+          "volcano lightning recorded Guatemala", "violin made from spider silk Kyoto", "lost Mozart waltz played Vienna",
+          "submarine cable sings whale tunes", "frozen squirrel seeds bloom Siberia", "clock loses single tick Geneva",
+          "octopus steals camera Wellington", "paper bridge holds truck Seoul", "desert snow puzzles farmers Chile"]
+
+TEN = list(range(1, 11))
 
 
 def item(title, owner="bbc", cat="world", hours_ago=12, text=None, primary=False, link=None):
@@ -86,10 +90,11 @@ class Ranking(unittest.TestCase):
         self.assertEqual(sorted(found[0]["sources"]), ["BBC", "DW"])
 
     def test_single_source_feature_is_allowed(self):
-        self.assertEqual(len(self.pick(pool())), 6)  # nine available, six per subject
+        self.assertEqual(len(self.pick(pool())), len(TOPICS))  # same subject, and none are left out
 
     def test_noise_and_repeats_are_dropped(self):
-        noise = [item(t, cat="science") for t in ("Wordle answer: quiz hints", "10 best telescopes", "Podcast: the week")]
+        noise = [item(t, cat="science") for t in ("Wordle answer: quiz hints", "10 best telescopes", "Podcast: the week",
+                                                      "Stars to steer by | Letter", "Starwatch: Mars", "Science stories of early 2026")]
         self.assertFalse({n["title"] for n in noise} & {s["title"] for s in self.pick(noise + pool())})
         self.assertNotIn(TOPICS[0], [s["title"] for s in self.pick(pool(), recent=[TOPICS[0]])])
 
@@ -117,15 +122,15 @@ class Writing(unittest.TestCase):
         return stories, name, g.call_count, q.call_count
 
     def test_one_call_when_all_is_well(self):
-        stories, name, g, q = self.write([(reply([3, 1, 2, 4, 5]), 5000)])
-        self.assertEqual(([s["id"] for s in stories], name, g, q), ([3, 1, 2, 4, 5], "Gemini", 1, 0))
+        stories, name, g, q = self.write([(reply([3, 1, 2, 4, 5, 6, 7, 8, 9, 10]), 5000)])
+        self.assertEqual(([s["id"] for s in stories], name, g, q), ([3, 1, 2, 4, 5, 6, 7, 8, 9, 10], "Gemini", 1, 0))
 
     def test_quota_exhausted_falls_back_and_stops_at_three_calls(self):
-        self.assertEqual(self.write([http_error(429)] * 2, [(reply([1, 2, 3, 4, 5]), 1)])[1:], ("Groq", 2, 1))
+        self.assertEqual(self.write([http_error(429)] * 2, [(reply(TEN), 1)])[1:], ("Groq", 2, 1))
         self.assertEqual(self.write([http_error(429)] * 2, [http_error(429)]), (None, "", 2, 1))
 
     def test_bad_key_is_not_retried(self):
-        self.assertEqual(self.write([http_error(400)], [(reply([1, 2, 3, 4, 5]), 1)])[1:], ("Groq", 1, 1))
+        self.assertEqual(self.write([http_error(400)], [(reply(TEN), 1)])[1:], ("Groq", 1, 1))
 
     def test_garbage_reply_falls_back(self):
         self.assertEqual(self.write([("not json", 1), (reply([1, 1, 99]), 1)], [TimeoutError()]), (None, "", 2, 1))
@@ -136,12 +141,19 @@ class Writing(unittest.TestCase):
         self.assertEqual(llm.unsupported_numbers(ok, source["evidence"]), set())
         self.assertEqual(llm.unsupported_numbers({**ok, "why": "It cost 45.5 million"}, source["evidence"]), {"45.5"})
         with self.assertRaises(ValueError):
-            llm.check(reply([1, 2, 3, 4, 5], what="It affected 77 towns."), self.candidates)
+            llm.check(reply(TEN, what="It affected 77 towns."), self.candidates)
+        raw = json.loads(reply(TEN))
+        raw["stories"][0]["what"] = "It affected 77 towns."
+        stories, notes = llm.check(json.dumps(raw), self.candidates)
+        self.assertEqual((stories[0]["what"], stories[0]["why"], len(stories), len(notes)),
+                         (self.candidates[0]["text"], "", 10, 1))
 
     def test_prompt_stays_small(self):
         big = [{**self.candidates[0], "id": n, "title": "t " * 200, "text": "x " * 400, "also": "y " * 200}
-               for n in range(1, 31)]
-        self.assertLess(len(llm.build_prompt(big)) / 4, 5500)
+               for n in range(1, 51)]
+        self.assertLess(len(llm.build_prompt(big)) / 4, 8500)
+        groq = len(llm.build_prompt(big[:llm.GROQ_CANDIDATES], 200, 0)) / 4 + llm.GROQ_OUTPUT_TOKENS
+        self.assertLess(groq, 8000)
 
 
 class WholeRun(unittest.TestCase):
@@ -159,6 +171,11 @@ class WholeRun(unittest.TestCase):
     def test_works_without_any_ai(self):
         got = self.go(items=pool() + [item(t, owner=o, cat="india") for t in TOPICS[6:8] for o in ("ndtv", "hindu")])
         self.assertEqual((got["date"], got["covers"], got["edition"]), ("2026-12-29", "2026-12-28", "basic"))
+
+    def test_basic_edition_size_follows_quality(self):
+        def size(scores):
+            return len(run.basic_edition([{"text": "t", "title": "t", "score": s} for s in scores]))
+        self.assertEqual([size([1] * 40), size([5] * 14 + [1] * 9), size([5] * 40), size([5] * 3)], [10, 14, 20, 3])
 
     def test_waits_until_due_and_writes_once(self):
         self.assertIsNone(self.go(NOW - timedelta(minutes=30)))

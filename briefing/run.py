@@ -5,7 +5,6 @@
 """
 import json
 import sys
-from collections import Counter
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
@@ -14,19 +13,15 @@ from .collect import IST, collect, load_json
 
 ROOT = Path(__file__).resolve().parent.parent
 READY_FROM = (4, 30)  # IST; yesterday's stories have settled by then
-BASIC_STORIES = 7
+BASIC_MIN, BASIC_MAX, BASIC_SCORE = 10, 20, 4.3
 
 
 def basic_edition(candidates):
-    """No-AI fallback: best-scored stories in the publishers' own words, at most two per subject."""
-    chosen, used = [], Counter()
-    for c in candidates:
-        if c["text"] and used[c["cat"]] < 2:
-            used[c["cat"]] += 1
-            chosen.append({**c, "headline": c["title"], "what": c["text"], "why": ""})
-        if len(chosen) == BASIC_STORIES:
-            break
-    return chosen
+    """No-AI fallback in the publishers' own words: 10 stories, and up to 20 when more score well."""
+    usable = [c for c in candidates if c["text"]]
+    strong = sum(c["score"] >= BASIC_SCORE for c in usable)
+    return [{**c, "headline": c["title"], "what": c["text"], "why": ""}
+            for c in usable[:min(max(strong, BASIC_MIN), BASIC_MAX)]]
 
 
 def write_json(path, value, **options):
