@@ -15,7 +15,7 @@ def footer(edition):
     if edition == "ai":
         return ("Chosen and summarised by AI from the publishers' own feeds. Open the source before relying on "
                 "a detail.")
-    return "The free AI services were unavailable today, so these are the publishers' own headlines and summaries."
+    return "Headlines and summaries are the publishers' own."
 
 
 def to_html(stories, covers, edition):
