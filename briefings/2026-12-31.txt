@@ -1,0 +1,104 @@
+Your morning briefing
+The most interesting news from Wednesday, 30 December 2026
+
+1. Anthropic turns off cybersecurity test after AI scanned users’ desktops
+Independent researchers discovered Umber Finch tool was quietly collecting information from some Claude accounts. Anthropic turned off a fraud-prevention test from its Claude Desktop product that had scanned data on some users’ computers, the AI company stated this week.
+Sources: The Guardian, Mint, CNBC, Engadget
+https://www.theguardian.com/technology/2026/dec/29/anthropic-fraud-prevention-test-ai-users-data-scan
+
+2. Google’s Gemini AI code breach is being investigated by the FBI
+The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing "a person familiar with the matter," the Financial Times reports that Google is working with the agency to resolve the incident, though the extent of what was stolen from the Gemini 4…
+Sources: The Verge, NDTV, BBC, The Times of India
+https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi
+
+3. Putin Apologized For Missile Over Finland. Here’s What We Know
+A downed missile and a rare apology from President Vladimir V. Putin of Russia have unsettled Finland at a time when Europe is already on edge.
+Sources: New York Times, Al Jazeera, The Guardian, BBC
+https://www.nytimes.com/2026/12/29/world/europe/finland-russia-missile-putin-apology.html
+
+4. Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work
+Alexandr Wang, Meta's 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his company and others are developing would "obviously" outrun their capabilities at some point, reports The New York Times. In a recording obtained by the paper, he said, "We're such retards. Humans are so…
+Sources: The Verge, The Times of India, The Guardian, Mint
+https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording
+
+5. Astronauts restore ISS functionality on third spacewalk to repair station’s cooling system
+American Anil Menon and Canadian Joshua Kutryk spent six and a half hours finishing repair work to restore cooling. Nasa and the Canadian Space Agency (CSA) conducted a third and final spacewalk outside the International Space Station, completing work to restore full functionality to one of the space station’s two external cooling loops, according to a statement from the US space agency.
+Sources: The Guardian, CBS News, Al Jazeera, The Times of India
+https://www.theguardian.com/science/2026/dec/29/international-space-station-repairs-spacewalk
+
+6. North Korea stole record $7bn in crypto in 2026, Seoul spy agency says
+The record haul includes October’s Binance heist, as South Korea's spy agency warns of AI-driven attacks next year.
+Sources: Al Jazeera, NDTV, The Times of India
+https://www.aljazeera.com/news/2026/12/30/north-korea-stole-record-7bn-in-crypto-in-2026-seoul-spy-agency-says?traffic_source=rss
+
+7. Rare Votive Stele Depicting Mesopotamian Moon God Identified in Turkey
+GRE FILLA, TURKEY— Türkiye Today reports that a rare Roman-era votive stele depicting a Mesopotamian god was uncovered at Gre Fılla, an archaeological mound in Diyarbakir Province. The second-century A.D. monument, which stands three feet tall and measures two feet wide, features a central figure framed by columns and a shell-shaped arch.
+Source: Archaeology Magazine (one outlet)
+https://archaeology.org/news/2026/12/29/rare-votive-stele-depicting-mesopotamian-moon-god-identified-in-turkey/
+
+8. Japan’s SMBC to take control of YES Bank in $7.5B deal
+The deal expected to strengthen ties between India and Japan This transaction is expected to increase the pro forma net worth of Yes Bank to Rs 1.2 lakh crore from Rs 53.268 crore and positions it as fifth largest private sector bank In the biggest-ever banking deal, Japanese financial firm Sumi…
+Sources: YourStory, The Times of India, The Hindu, Mint
+https://yourstory.com/2026/12/japans-smbc-to-become-yes-bank-promoter-by-acquiring-62-pc-stake-to-infuse-rs-53180-cr
+
+9. Why a Mysterious Figure on Moche Pottery Shifted from Warrior to Priestess
+SAN JOSÉ DE MORO, PERU—During the height of Peru’s ancient Moche culture in the first millennium A.D., artists created elaborately painted pots, a number of which seem to depict an important religious ritual known as the Burial Ceremony. Phys.org reports that one of the key figures in these compositions, simply known as “The Kneeler,” gradually shifted from male to female over time.
+Source: Archaeology Magazine (one outlet)
+https://archaeology.org/news/2026/12/30/why-a-mysterious-figure-on-moche-pottery-shifted-from-warrior-to-priestess/
+
+10. Russia and Ukraine swap 350 POWs each ahead of brief New Year ceasefire
+Russia and Ukraine exchanged 350 prisoners of war each on Wednesday during an operation in Belarus, Russia’s Defence Ministry said, hours after Moscow and Kyiv launched long-range bombardments and ahead of a 48-hour New Year ceasefire. Further prisoner swaps were expected on Thursday.
+Sources: France 24, DW, Sky News, CBS News
+https://www.france24.com/en/europe/20261230-russia-and-ukraine-swap-350-pows-each-ahead-brief-new-year-ceasefire
+
+11. Snapchat will add a 90-minute time limit for teens as part of child safety settlement
+Snapchat has agreed to implement a 90-minute daily time limit for teens, nighttime restrictions, and new controls over its algorithmic feed as part of the child safety settlement it reached with states across the US. In an announcement on Wednesday, Snapchat says it will pay $350 million to the 39 states and territories that are…
+Sources: The Verge, CNBC, CBS News, Al Jazeera
+https://www.theverge.com/tech/1063552/snapchat-child-safety-lawsuit-settlement
+
+12. India, Bangladesh spar over Hasina's bid to return
+Exiled Bangladeshi Prime MInister Sheikh Hasina's attempt to return to Dhaka has further strained tensions between India and Bangladesh.
+Sources: DW, France 24, Al Jazeera, New York Times
+https://www.dw.com/en/india-bangladesh-spar-over-hasina-s-bid-to-return/live-80318117?maca=en-rss-en-all-1573-rdf
+
+13. 11-year-old boy becomes Buddhist leader in Mongolia - as China issues warning
+An 11-year-old boy has become the highest-ranking Buddhist leader in Mongolia.
+Sources: Sky News, Al Jazeera, The Times of India, DW
+https://news.sky.com/story/boy-11-becomes-mongolias-top-buddhist-leader-13628579
+
+14. The secret to exercise’s brain-protecting power may be hiding in your blood
+Scientists have discovered that exercise enriches tiny circulating particles with a muscle-produced protein that helps protect memory. These particles improved memory in aging mice and prevented Alzheimer’s-related memory deficits in animal models, revealing a promising new pathway for protecting brain health.
+Source: ScienceDaily (one outlet)
+https://www.sciencedaily.com/releases/2026/12/261219225148.htm
+
+15. Tiny magnetic whirlwinds reveal hidden flaws in quantum devices
+Physicists have discovered that tiny magnetic whirlwinds can expose hidden imperfections inside quantum devices without taking them apart. The unexpected discovery could lead to better computer memory and more powerful sensors at a fraction of the cost of traditional inspection methods.
+Source: ScienceDaily (one outlet)
+https://www.sciencedaily.com/releases/2026/12/261229020619.htm
+
+16. Pup Max I: The Vatican Has a New Best Friend
+Max, a 6-month-old chow chow, was a gift to Pope Leo XIV, but is being looked after by the entire papal household, the Vatican said.
+Sources: New York Times, ABC News, CBS News, BBC
+https://www.nytimes.com/2026/12/29/world/europe/pope-dog-vatican-max-chow-chow.html
+
+17. Giant radio bubbles offer clues to the origin of odd radio circles
+Astronomers have discovered two large, overlapping radio shells around the elliptical galaxy LEDA 217397. Each shell has a radius of nearly 114 kiloparsecs, or roughly 372,000 light-years.
+Source: Phys.org (one outlet)
+https://phys.org/news/2026-12-giant-radio-clues-odd-circles.html
+
+18. 'Hot-dust clock' reveals how quasar feedback shapes host galaxies
+Researchers have proposed a "hot-dust clock" to arrange luminous quasars by evolutionary stage. Using this evolutionary sequence, the researchers traced the long-term evolution of star formation rates in host galaxies and the extent to which dust dims light from star-forming regions, a process known as dust attenuation.
+Source: Phys.org (one outlet)
+https://phys.org/news/2026-12-hot-clock-reveals-quasar-feedback.html
+
+19. Scientists discover how discarded strawberry leaves could help fight Parkinson’s
+Strawberry leaves contain more antioxidant polyphenols than the fruit itself and may help protect brain cells against damage linked to Parkinson’s disease. Researchers found that strawberry leaf extract improved movement and reduced nerve cell damage in mice with Parkinson’s-like symptoms.
+Source: ScienceDaily (one outlet)
+https://www.sciencedaily.com/releases/2026/12/261230080901.htm
+
+20. Israeli intelligence links Iran to alleged Cuban drone threat to US
+Meanwhile, a Reuters investigation has revealed that Donald Trump was briefed by Israeli intelligence in 2025 about an alleged Iranian drone supply to Cuba, which could potentially threaten US targets. The report raises questions about how the alleged threat factored into the US decision to strike Cuba. FRANCE 24’s Leela Jacinto explains what this reveals about Trump’s foreign policy priorities.
+Sources: France 24, Al Jazeera, NDTV, The Times of India
+https://www.france24.com/en/israeli-intelligence-links-iran-to-alleged-cuban-drone-threat-to-us
+
+Headlines and summaries are the publishers' own.
