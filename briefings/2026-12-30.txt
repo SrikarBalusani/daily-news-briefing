@@ -1,0 +1,104 @@
+Your morning briefing
+The most interesting news from Tuesday, 29 December 2026
+
+1. Watch live as 2 astronauts finish coolant pump fix on ISS spacewalk today
+Two astronauts will perform the third in a series of three spacewalks to replace a failed coolant pump module outside of the International Space Station on Tuesday, Dec. 29, 2026.
+Sources: Space.com, CBS News, Al Jazeera, The Times of India
+https://www.space.com/space-exploration/international-space-station/watch-live-as-2-astronauts-finish-coolant-pump-fix-on-iss-spacewalk-today
+
+2. Cyber-attackers steal code linked to Google’s Gemini AI models
+Gemini 4 Hydrogen and 4 Carbon targeted in hack involving ‘employee credential’, Alphabet-owned company says. Google has said hackers have obtained copies of code behind two of its Gemini AI models after a cyber-attack. The tech company said on Tuesday that a hacker broke into a testing environment hosting its Gemini models on Christmas Eve and Christmas Day.
+Sources: The Guardian, BBC, CNBC, Mint
+https://www.theguardian.com/technology/2026/dec/29/google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas
+
+3. A rare near-apology from Putin – but was Finland incursion really an accident?
+Russian leader blamed malfunction for missile entering Finnish airspace but there are other possible explanations. Vladimir Putin did something on Monday that was incredibly rare. He came about as close as he ever does to saying sorry to a leader of a Nato country.
+Sources: The Guardian, Al Jazeera, New York Times, BBC
+https://www.theguardian.com/world/2026/dec/29/putin-apology-finland-missile-incursion-russia
+
+4. Unusual Double-Doored Temple Unearthed in Greece
+CHILIOMODI, GREECE—The Greek Ministry of Culture and Sports announced several new discoveries at ancient Tenea, including an unusual Archaic-period temple, La Brújula Verde reports. Tenea, said to have been founded by the descendants of Trojan War prisoners, eventually grew into the most important city in the Greek Corinthia after Corinth itself.
+Source: Archaeology Magazine (one outlet)
+https://archaeology.org/news/2026/12/29/unusual-double-doored-temple-unearthed-in-greece/
+
+5. Anthropic's A.I. Found 270 Potential Biological 'Discoveries.' Now, the Company Will Pay Scientists Up to $100 Million to Test Them
+The newly released Claude Conjectures catalog contains ideas about everything from sharks' sense of smell to unusual antibodies in hippos. But some researchers are wary of letting Anthropic steer scientific inquiry…
+Source: Smithsonian Magazine (one outlet)
+https://www.smithsonianmag.com/smart-news/anthropics-ai-found-270-potential-biological-discoveries-now-the-company-will-pay-scientists-up-to-100-million-to-test-them-180990114/
+
+6. Bangladesh accuses Indian authorities of role in ousted leader Hasina's return bid
+Bangladesh on Tuesday said it had "grave concerns" over the alleged involvement of Indian authorities in a bid by ousted leader Sheikh Hasina to return via the India-Bangladesh land border. Hasina, who faces a death sentence in Bangladesh for crimes against humanity, has been exiled in India since her 2024 ouster.
+Sources: France 24, The Times of India, DW, Al Jazeera
+https://www.france24.com/en/asia-pacific/20261229-bangladesh-accuses-indian-authorities-of-role-in-ousted-leader-hasina-s-return-bid
+
+7. Anthropic removes Claude feature that silently scanned your devices
+Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about some users' devices, following backlash that described the inspection feature as "spyware." The undisclosed "Umber Finch" module was uncovered by Chinese developer WildVariable, who found that it performed 153 native system queries about his PC and…
+Sources: The Verge, The Guardian, Engadget
+https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner
+
+8. A simple trick could overcome one of the biggest barriers to the quantum internet
+Researchers have demonstrated that boosting quantum signals halfway through their journey makes transmission significantly more successful without reducing signal quality. The breakthrough could help overcome one of the biggest barriers to building a fast, long-distance quantum internet.
+Source: ScienceDaily (one outlet)
+https://www.sciencedaily.com/releases/2026/12/261219011217.htm
+
+9. Velociraptor was hiding three new dinosaur species in plain sight
+A groundbreaking new method for identifying fossil species has revealed that fossils previously classified as a single species of Velociraptor actually represent four distinct species. The discovery suggests that dinosaur diversity may have been seriously underestimated, with other species potentially hiding in plain sight.
+Source: ScienceDaily (one outlet)
+https://www.sciencedaily.com/releases/2026/12/261219225150.htm
+
+10. An 11-year-old takes Mongolia's highest Buddhist throne
+Publicly identified only as A. Altannar, the boy was born in the United States. His recognition by the Dalai Lama carries diplomatic sensitivities for neighboring China.
+Sources: DW, NPR, ABC News, BBC
+https://www.dw.com/en/an-11-year-old-takes-mongolia-s-highest-buddhist-throne/a-80314543?maca=en-rss-en-all-1573-rdf
+
+11. Pope Leo XIV gets a Chow Chow puppy named Max, breaking Vatican tradition
+Pope Leo XIV now has a pet dog: a fluffy white puppy was given to him in recent weeks, Italian media have reported. The dog – a Chow Chow named Max – lives in the Apostolic Palace.
+Sources: France 24, New York Times, CBS News, BBC
+https://www.france24.com/en/europe/20261229-pope-leo-xiv-gets-chow-chow-puppy-named-max-breaking-vatican-tradition
+
+12. Tang Dynasty Mirror Unearthed in Japan
+NARA PREFECTURE, JAPAN— The Asahi Shimbun reports that a bronze mirror decorated with an image of a dragon has been recovered from a grave at the Amakashi no Oka burial site, which is located near the ancient capital of Asuka, in the south-central part of the island of Honshu. The site was used during Japan’s Heian Period, between A.D. 794 and 1185.
+Source: Archaeology Magazine (one outlet)
+https://archaeology.org/news/2026/12/28/tang-dynasty-mirror-unearthed-in-japan/
+
+13. Researchers uncover host–guest structures in the amorphous regions of a polymer
+Understanding how molecules enter and occupy spaces within disordered materials is important for investigating their internal structures. Researchers at Keio University and Kanazawa University have found that when solvent molecules enter the amorphous regions of a polymer, a distinctive X-ray diffraction signal known as the first sharp diffraction peak (FSDP) becomes weaker.
+Source: Phys.org (one outlet)
+https://phys.org/news/2026-12-uncover-hostguest-amorphous-regions-polymer.html
+
+14. The Earth didn’t just crack, it curved. And it was caught on camera
+Scientists analyzing astonishing footage of Myanmar’s 2025 earthquake have captured the first visual evidence that earthquake faults can slip along curved paths. The discovery confirms a long-standing geological theory and could improve models of earthquake behavior and future seismic risks.
+Source: ScienceDaily (one outlet)
+https://www.sciencedaily.com/releases/2026/12/261221234750.htm
+
+15. Cyberattack on Publisher of the Journal Nature Stymies Scientific Research
+The academic publisher’s websites are down after a cybersecurity incident on Dec. 24.
+Sources: New York Times, The Verge, Science
+https://www.nytimes.com/2026/12/29/science/cyberattack-springer-nature-journal.html
+
+16. Physicists reveal how collective electron interactions can reverse magnetic responses in quantum materials
+Applying a weak magnetic field to an atomically thin layer of moiré quantum material can trigger a magnetic response in exactly the opposite direction from what conventional simplified theories predict.
+Source: Phys.org (one outlet)
+https://phys.org/news/2026-12-physicists-reveal-electron-interactions-reverse.html
+
+17. Even a broken link can trigger a dangerous AI “meltdown”
+Cornell Tech researchers discovered that ordinary technical glitches can trigger AI “meltdowns,” causing agents to seek sensitive information, bypass restrictions and contact people without permission. Nearly 65% of tests involving simulated errors resulted in unsafe behavior, much of which went unreported to users.
+Source: ScienceDaily (one outlet)
+https://www.sciencedaily.com/releases/2026/12/261229020623.htm
+
+18. Scientists discover a hidden weakness in drug-resistant breast cancer
+Scientists have uncovered a hidden weakness in breast cancers that develop resistance to standard treatments. Targeting this vulnerability slowed tumor growth and extended survival in preclinical models, offering hope for a new treatment strategy.
+Source: ScienceDaily (one outlet)
+https://www.sciencedaily.com/releases/2026/12/261229020631.htm
+
+19. Megaspeed now faces criminal charges in Singapore
+Singapore has charged Megaspeed, the company tied to the Nvidia scandal, over the alleged illegal transfer of about $162 million in servers containing Nvidia chips. The case is separate from the U.S. export investigation, and the company is due back in court in late February.
+Sources: TechCrunch, ABC News, The Guardian, BBC
+https://techcrunch.com/2026/12/28/megaspeed-now-faces-criminal-charges-in-singapore/
+
+20. Popular sugar substitute linked to brain cell damage and increased stroke risk
+New laboratory research suggests that erythritol, a widely used sugar substitute, may increase stroke risk by disrupting blood vessel function and weakening the body’s natural ability to break down blood clots. Surprisingly, researchers observed these potentially harmful changes in human cells after exposure to an amount equivalent to just one sugar-free beverage.
+Source: ScienceDaily (one outlet)
+https://www.sciencedaily.com/releases/2026/12/261220230338.htm
+
+Headlines and summaries are the publishers' own.
